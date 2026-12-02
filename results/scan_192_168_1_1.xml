@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Tue Dec  1 22:43:54 2026 as: nmap -sV -T3 -&#45;top-ports 50 -oX results/scan_192_168_1_1.xml 192.168.1.1 -->
+<nmaprun scanner="nmap" args="nmap -sV -T3 -&#45;top-ports 50 -oX results/scan_192_168_1_1.xml 192.168.1.1" start="1796139834" startstr="Tue Dec  1 22:43:54 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="50" services="21-23,25-26,53,80-81,110-111,113,135,139,143,179,199,443,445,465,514-515,548,554,587,646,993,995,1025-1027,1433,1720,1723,2000-2001,3306,3389,5060,5666,5900,6001,8000,8008,8080,8443,8888,10000,32768,49152,49154"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.1" addrtype="ipv4"/>
+<address addr="CC:71:90:4E:B2:B0" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796139837" endtime="1796139868"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.1" addrtype="ipv4"/>
+<address addr="CC:71:90:4E:B2:B0" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="45">
+<extrareasons reason="reset" count="45" proto="tcp" ports="22,25-26,81,110-111,113,135,139,143,179,199,445,465,514-515,548,554,587,646,993,995,1025-1027,1433,1720,1723,2000-2001,3306,3389,5060,5666,5900,6001,8000,8008,8080,8443,8888,10000,32768,49152,49154"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+<port protocol="tcp" portid="23"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="telnet" product="utelnetd" hostname="tc" ostype="Unix" method="probed" conf="10"/></port>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="tcpwrapped" method="probed" conf="8"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Boa httpd" method="probed" conf="10"><cpe>cpe:/a:boa:boa</cpe></service></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Boa httpd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:boa:boa</cpe></service></port>
+</ports>
+<times srtt="9578" rttvar="2994" to="100000"/>
+</host>
+<runstats><finished time="1796139868" timestr="Tue Dec  1 22:44:28 2026" summary="Nmap done at Tue Dec  1 22:44:28 2026; 1 IP address (1 host up) scanned in 34.08 seconds" elapsed="34.08" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

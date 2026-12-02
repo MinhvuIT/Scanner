@@ -1,0 +1,58 @@
+[
+  {
+    "host": "192.168.1.131",
+    "port": 135,
+    "protocol": "tcp",
+    "service": "msrpc",
+    "product": "Microsoft Windows RPC",
+    "version": ""
+  },
+  {
+    "host": "192.168.1.131",
+    "port": 139,
+    "protocol": "tcp",
+    "service": "netbios-ssn",
+    "product": "Microsoft Windows netbios-ssn",
+    "version": ""
+  },
+  {
+    "host": "192.168.1.131",
+    "port": 445,
+    "protocol": "tcp",
+    "service": "microsoft-ds",
+    "product": "",
+    "version": ""
+  },
+  {
+    "host": "192.168.1.131",
+    "port": 3306,
+    "protocol": "tcp",
+    "service": "mysql",
+    "product": "MySQL",
+    "version": ""
+  },
+  {
+    "host": "192.168.1.131",
+    "port": 5432,
+    "protocol": "tcp",
+    "service": "postgresql",
+    "product": "PostgreSQL DB",
+    "version": ""
+  },
+  {
+    "host": "192.168.1.131",
+    "port": 8000,
+    "protocol": "tcp",
+    "service": "http",
+    "product": "Splunkd httpd",
+    "version": ""
+  },
+  {
+    "host": "192.168.1.131",
+    "port": 8089,
+    "protocol": "tcp",
+    "service": "http",
+    "product": "Splunkd httpd",
+    "version": ""
+  }
+]

@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Tue Dec  1 22:55:42 2026 as: nmap -sV -T3 -&#45;top-ports 200 -&#45;script vuln -oX results/scan_192_168_1_126.xml 192.168.1.126 -->
+<nmaprun scanner="nmap" args="nmap -sV -T3 -&#45;top-ports 200 -&#45;script vuln -oX results/scan_192_168_1_126.xml 192.168.1.126" start="1796140542" startstr="Tue Dec  1 22:55:42 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="200" services="1,3,7,9,13,17,19,21-23,25-26,37,53,79-82,88,100,106,110-111,113,119,135,139,143-144,179,199,254-255,280,311,389,427,443-445,464-465,497,513-515,543-544,548,554,587,593,625,631,636,646,787,808,873,902,990,993,995,1000,1022,1024-1033,1035-1041,1044,1048-1050,1053-1054,1056,1058-1059,1064-1066,1069,1071,1074,1080,1110,1234,1433,1494,1521,1720,1723,1755,1761,1801,1900,1935,1998,2000-2003,2005,2049,2103,2105,2107,2121,2161,2301,2383,2401,2601,2717,2869,2967,3000-3001,3128,3268,3306,3389,3689-3690,3703,3986,4000-4001,4045,4899,5000-5001,5003,5009,5050-5051,5060,5101,5120,5190,5357,5432,5555,5631,5666,5800,5900-5901,6000-6002,6004,6112,6646,6666,7000,7070,7937-7938,8000,8002,8008-8010,8031,8080-8081,8443,8888,9000-9001,9090,9100,9102,9999-10001,10010,32768,32771,49152-49157,50000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.126" addrtype="ipv4"/>
+<address addr="CC:71:90:F2:9E:0A" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1796140558" endtime="1796140686"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.126" addrtype="ipv4"/>
+<address addr="CC:71:90:F2:9E:0A" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="closed" count="196">
+<extrareasons reason="reset" count="196" proto="tcp" ports="1,3,7,9,13,17,19,21,23,25-26,37,79,81-82,88,100,106,110-111,113,119,135,139,143-144,179,199,254-255,280,311,389,427,444-445,464-465,497,513-515,543-544,548,554,587,593,625,631,636,646,787,808,873,902,990,993,995,1000,1022,1024-1033,1035-1041,1044,1048-1050,1053-1054,1056,1058-1059,1064-1066,1069,1071,1074,1080,1110,1234,1433,1494,1521,1720,1723,1755,1761,1801,1900,1935,1998,2000-2003,2005,2049,2103,2105,2107,2121,2161,2301,2383,2401,2601,2717,2869,2967,3000-3001,3128,3268,3306,3389,3689-3690,3703,3986,4000-4001,4045,4899,5000-5001,5003,5009,5050-5051,5060,5101,5120,5190,5357,5432,5555,5631,5666,5800,5900-5901,6000-6002,6004,6112,6646,6666,7000,7070,7937-7938,8000,8002,8008-8010,8031,8080-8081,8443,8888,9000-9001,9090,9100,9102,9999-10001,10010,32768,32771,49152-49157,50000"/>
+</extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="Dropbear sshd" version="2022.82" extrainfo="protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:matt_johnston:dropbear_ssh_server:2022.82</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="domain" product="dnsmasq" version="2.72" method="probed" conf="10"><cpe>cpe:/a:thekelleys:dnsmasq:2.72</cpe></service><script id="vulners" output="&#xa;  cpe:/a:thekelleys:dnsmasq:2.72: &#xa;    &#x9;EDB-ID:42943&#x9;9.8&#x9;https://vulners.com/exploitdb/EDB-ID:42943&#x9;*EXPLOIT*&#xa;    &#x9;EDB-ID:42942&#x9;9.8&#x9;https://vulners.com/exploitdb/EDB-ID:42942&#x9;*EXPLOIT*&#xa;    &#x9;EDB-ID:42941&#x9;9.8&#x9;https://vulners.com/exploitdb/EDB-ID:42941&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2017-14493&#x9;9.8&#x9;https://vulners.com/cve/CVE-2017-14493&#xa;    &#x9;CVE-2017-14492&#x9;9.8&#x9;https://vulners.com/cve/CVE-2017-14492&#xa;    &#x9;CVE-2017-14491&#x9;9.8&#x9;https://vulners.com/cve/CVE-2017-14491&#xa;    &#x9;CVE-2026-4892&#x9;8.8&#x9;https://vulners.com/cve/CVE-2026-4892&#xa;    &#x9;274DC2E1-93D6-5CED-8A97-53B6DC183289&#x9;8.4&#x9;https://vulners.com/githubexploit/274DC2E1-93D6-5CED-8A97-53B6DC183289&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2020-25682&#x9;8.3&#x9;https://vulners.com/cve/CVE-2020-25682&#xa;    &#x9;CVE-2020-25681&#x9;8.3&#x9;https://vulners.com/cve/CVE-2020-25681&#xa;    &#x9;SSV:96623&#x9;7.8&#x9;https://vulners.com/seebug/SSV:96623&#x9;*EXPLOIT*&#xa;    &#x9;EXPLOITPACK:708148DF89AFEA44750A9B84E292A6B9&#x9;7.8&#x9;https://vulners.com/exploitpack/EXPLOITPACK:708148DF89AFEA44750A9B84E292A6B9&#x9;*EXPLOIT*&#xa;    &#x9;EDB-ID:42946&#x9;7.8&#x9;https://vulners.com/exploitdb/EDB-ID:42946&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2017-14496&#x9;7.8&#x9;https://vulners.com/cve/CVE-2017-14496&#xa;    &#x9;1337DAY-ID-28727&#x9;7.8&#x9;https://vulners.com/zdt/1337DAY-ID-28727&#x9;*EXPLOIT*&#xa;    &#x9;SSV:96620&#x9;7.5&#x9;https://vulners.com/seebug/SSV:96620&#x9;*EXPLOIT*&#xa;    &#x9;SSV:96619&#x9;7.5&#x9;https://vulners.com/seebug/SSV:96619&#x9;*EXPLOIT*&#xa;    &#x9;SSV:96618&#x9;7.5&#x9;https://vulners.com/seebug/SSV:96618&#x9;*EXPLOIT*&#xa;    &#x9;EXPLOITPACK:E661AED6AF5BCC1565D1CB0F9878E40B&#x9;7.5&#x9;https://vulners.com/exploitpack/EXPLOITPACK:E661AED6AF5BCC1565D1CB0F9878E40B&#x9;*EXPLOIT*&#xa;    &#x9;EXPLOITPACK:95340EB39AF331E01096F2B1CF7F1DE2&#x9;7.5&#x9;https://vulners.com/exploitpack/EXPLOITPACK:95340EB39AF331E01096F2B1CF7F1DE2&#x9;*EXPLOIT*&#xa;    &#x9;EXPLOITPACK:572F56450B83EECCA41D07EF1B33B48B&#x9;7.5&#x9;https://vulners.com/exploitpack/EXPLOITPACK:572F56450B83EECCA41D07EF1B33B48B&#x9;*EXPLOIT*&#xa;    &#x9;EDB-ID:42945&#x9;7.5&#x9;https://vulners.com/exploitdb/EDB-ID:42945&#x9;*EXPLOIT*&#xa;    &#x9;D89462A2-BEEE-517B-8E72-974960ADA6CF&#x9;7.5&#x9;https://vulners.com/githubexploit/D89462A2-BEEE-517B-8E72-974960ADA6CF&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-5172&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-5172&#xa;    &#x9;CVE-2026-4891&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-4891&#xa;    &#x9;CVE-2026-4890&#x9;7.5&#x9;https://vulners.com/cve/CVE-2026-4890&#xa;    &#x9;CVE-2023-50387&#x9;7.5&#x9;https://vulners.com/cve/CVE-2023-50387&#xa;    &#x9;CVE-2023-28450&#x9;7.5&#x9;https://vulners.com/cve/CVE-2023-28450&#xa;    &#x9;CVE-2022-0934&#x9;7.5&#x9;https://vulners.com/cve/CVE-2022-0934&#xa;    &#x9;CVE-2019-14513&#x9;7.5&#x9;https://vulners.com/cve/CVE-2019-14513&#xa;    &#x9;CVE-2017-15107&#x9;7.5&#x9;https://vulners.com/cve/CVE-2017-15107&#xa;    &#x9;CVE-2017-14495&#x9;7.5&#x9;https://vulners.com/cve/CVE-2017-14495&#xa;    &#x9;CVE-2017-13704&#x9;7.5&#x9;https://vulners.com/cve/CVE-2017-13704&#xa;    &#x9;CVE-2015-8899&#x9;7.5&#x9;https://vulners.com/cve/CVE-2015-8899&#xa;    &#x9;1337DAY-ID-28724&#x9;7.5&#x9;https://vulners.com/zdt/1337DAY-ID-28724&#x9;*EXPLOIT*&#xa;    &#x9;1337DAY-ID-28723&#x9;7.5&#x9;https://vulners.com/zdt/1337DAY-ID-28723&#x9;*EXPLOIT*&#xa;    &#x9;1337DAY-ID-28720&#x9;7.5&#x9;https://vulners.com/zdt/1337DAY-ID-28720&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-2291&#x9;7.3&#x9;https://vulners.com/cve/CVE-2026-2291&#xa;    &#x9;4F1A4896-11BE-5249-BE22-E37DF74388BE&#x9;7.3&#x9;https://vulners.com/githubexploit/4F1A4896-11BE-5249-BE22-E37DF74388BE&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2020-25687&#x9;7.1&#x9;https://vulners.com/cve/CVE-2020-25687&#xa;    &#x9;CVE-2020-25683&#x9;7.1&#x9;https://vulners.com/cve/CVE-2020-25683&#xa;    &#x9;CVE-2015-3294&#x9;6.4&#x9;https://vulners.com/cve/CVE-2015-3294&#xa;    &#x9;EDB-ID:42944&#x9;5.9&#x9;https://vulners.com/exploitdb/EDB-ID:42944&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-12725&#x9;5.9&#x9;https://vulners.com/cve/CVE-2026-12725&#xa;    &#x9;CVE-2017-14494&#x9;5.9&#x9;https://vulners.com/cve/CVE-2017-14494&#xa;    &#x9;E0B34E43-4E6A-58FC-828B-7216B4925AB7&#x9;5.3&#x9;https://vulners.com/githubexploit/E0B34E43-4E6A-58FC-828B-7216B4925AB7&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2026-4893&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-4893&#xa;    &#x9;CVE-2026-12969&#x9;5.3&#x9;https://vulners.com/cve/CVE-2026-12969&#xa;    &#x9;15485AC1-5C4A-57D4-ABEE-9D08CE94CB82&#x9;5.3&#x9;https://vulners.com/githubexploit/15485AC1-5C4A-57D4-ABEE-9D08CE94CB82&#x9;*EXPLOIT*&#xa;    &#x9;SSV:96622&#x9;5.0&#x9;https://vulners.com/seebug/SSV:96622&#x9;*EXPLOIT*&#xa;    &#x9;EXPLOITPACK:C0456C7DF1625677A211CB9799B79F9A&#x9;5.0&#x9;https://vulners.com/exploitpack/EXPLOITPACK:C0456C7DF1625677A211CB9799B79F9A&#x9;*EXPLOIT*&#xa;    &#x9;1337DAY-ID-28726&#x9;5.0&#x9;https://vulners.com/zdt/1337DAY-ID-28726&#x9;*EXPLOIT*&#xa;    &#x9;SSV:96621&#x9;4.3&#x9;https://vulners.com/seebug/SSV:96621&#x9;*EXPLOIT*&#xa;    &#x9;EXPLOITPACK:22D470FAFA79A3DB978CC3F8766CC759&#x9;4.3&#x9;https://vulners.com/exploitpack/EXPLOITPACK:22D470FAFA79A3DB978CC3F8766CC759&#x9;*EXPLOIT*&#xa;    &#x9;CVE-2021-3448&#x9;4.3&#x9;https://vulners.com/cve/CVE-2021-3448&#xa;    &#x9;CVE-2020-25686&#x9;4.3&#x9;https://vulners.com/cve/CVE-2020-25686&#xa;    &#x9;CVE-2020-25685&#x9;4.3&#x9;https://vulners.com/cve/CVE-2020-25685&#xa;    &#x9;CVE-2020-25684&#x9;4.3&#x9;https://vulners.com/cve/CVE-2020-25684&#xa;    &#x9;CVE-2019-14834&#x9;4.3&#x9;https://vulners.com/cve/CVE-2019-14834&#xa;    &#x9;CBF3EF2D-3A5B-5110-A374-4A5ADE9AC91A&#x9;4.3&#x9;https://vulners.com/githubexploit/CBF3EF2D-3A5B-5110-A374-4A5ADE9AC91A&#x9;*EXPLOIT*&#xa;    &#x9;54E54B28-6154-5E4D-8DFA-D9BB3D53034A&#x9;4.3&#x9;https://vulners.com/gitee/54E54B28-6154-5E4D-8DFA-D9BB3D53034A&#x9;*EXPLOIT*&#xa;    &#x9;1337DAY-ID-28725&#x9;4.3&#x9;https://vulners.com/zdt/1337DAY-ID-28725&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:144480&#x9;0.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:144480&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:144479&#x9;0.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:144479&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:144473&#x9;0.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:144473&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:144471&#x9;0.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:144471&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:144468&#x9;0.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:144468&#x9;*EXPLOIT*&#xa;    &#x9;PACKETSTORM:144462&#x9;0.0&#x9;https://vulners.com/packetstorm/PACKETSTORM:144462&#x9;*EXPLOIT*"><table key="cpe:/a:thekelleys:dnsmasq:2.72">
+<table>
+<elem key="cvss">9.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EDB-ID:42943</elem>
+<elem key="type">exploitdb</elem>
+</table>
+<table>
+<elem key="cvss">9.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EDB-ID:42942</elem>
+<elem key="type">exploitdb</elem>
+</table>
+<table>
+<elem key="cvss">9.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EDB-ID:42941</elem>
+<elem key="type">exploitdb</elem>
+</table>
+<table>
+<elem key="cvss">9.8</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-14493</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">9.8</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-14492</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">9.8</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-14491</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">8.8</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-4892</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">8.4</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">274DC2E1-93D6-5CED-8A97-53B6DC183289</elem>
+<elem key="type">githubexploit</elem>
+</table>
+<table>
+<elem key="cvss">8.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25682</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">8.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25681</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">SSV:96623</elem>
+<elem key="type">seebug</elem>
+</table>
+<table>
+<elem key="cvss">7.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EXPLOITPACK:708148DF89AFEA44750A9B84E292A6B9</elem>
+<elem key="type">exploitpack</elem>
+</table>
+<table>
+<elem key="cvss">7.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EDB-ID:42946</elem>
+<elem key="type">exploitdb</elem>
+</table>
+<table>
+<elem key="cvss">7.8</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-14496</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.8</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">1337DAY-ID-28727</elem>
+<elem key="type">zdt</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">SSV:96620</elem>
+<elem key="type">seebug</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">SSV:96619</elem>
+<elem key="type">seebug</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">SSV:96618</elem>
+<elem key="type">seebug</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EXPLOITPACK:E661AED6AF5BCC1565D1CB0F9878E40B</elem>
+<elem key="type">exploitpack</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EXPLOITPACK:95340EB39AF331E01096F2B1CF7F1DE2</elem>
+<elem key="type">exploitpack</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EXPLOITPACK:572F56450B83EECCA41D07EF1B33B48B</elem>
+<elem key="type">exploitpack</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EDB-ID:42945</elem>
+<elem key="type">exploitdb</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">D89462A2-BEEE-517B-8E72-974960ADA6CF</elem>
+<elem key="type">githubexploit</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-5172</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-4891</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-4890</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2023-50387</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2023-28450</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2022-0934</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2019-14513</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-15107</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-14495</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-13704</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2015-8899</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">1337DAY-ID-28724</elem>
+<elem key="type">zdt</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">1337DAY-ID-28723</elem>
+<elem key="type">zdt</elem>
+</table>
+<table>
+<elem key="cvss">7.5</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">1337DAY-ID-28720</elem>
+<elem key="type">zdt</elem>
+</table>
+<table>
+<elem key="cvss">7.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-2291</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">4F1A4896-11BE-5249-BE22-E37DF74388BE</elem>
+<elem key="type">githubexploit</elem>
+</table>
+<table>
+<elem key="cvss">7.1</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25687</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">7.1</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25683</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">6.4</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2015-3294</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">5.9</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EDB-ID:42944</elem>
+<elem key="type">exploitdb</elem>
+</table>
+<table>
+<elem key="cvss">5.9</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-12725</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">5.9</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2017-14494</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">5.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">E0B34E43-4E6A-58FC-828B-7216B4925AB7</elem>
+<elem key="type">githubexploit</elem>
+</table>
+<table>
+<elem key="cvss">5.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-4893</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">5.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2026-12969</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">5.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">15485AC1-5C4A-57D4-ABEE-9D08CE94CB82</elem>
+<elem key="type">githubexploit</elem>
+</table>
+<table>
+<elem key="cvss">5.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">SSV:96622</elem>
+<elem key="type">seebug</elem>
+</table>
+<table>
+<elem key="cvss">5.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EXPLOITPACK:C0456C7DF1625677A211CB9799B79F9A</elem>
+<elem key="type">exploitpack</elem>
+</table>
+<table>
+<elem key="cvss">5.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">1337DAY-ID-28726</elem>
+<elem key="type">zdt</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">SSV:96621</elem>
+<elem key="type">seebug</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">EXPLOITPACK:22D470FAFA79A3DB978CC3F8766CC759</elem>
+<elem key="type">exploitpack</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2021-3448</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25686</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25685</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2020-25684</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">false</elem>
+<elem key="id">CVE-2019-14834</elem>
+<elem key="type">cve</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">CBF3EF2D-3A5B-5110-A374-4A5ADE9AC91A</elem>
+<elem key="type">githubexploit</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">54E54B28-6154-5E4D-8DFA-D9BB3D53034A</elem>
+<elem key="type">gitee</elem>
+</table>
+<table>
+<elem key="cvss">4.3</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">1337DAY-ID-28725</elem>
+<elem key="type">zdt</elem>
+</table>
+<table>
+<elem key="cvss">0.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">PACKETSTORM:144480</elem>
+<elem key="type">packetstorm</elem>
+</table>
+<table>
+<elem key="cvss">0.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">PACKETSTORM:144479</elem>
+<elem key="type">packetstorm</elem>
+</table>
+<table>
+<elem key="cvss">0.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">PACKETSTORM:144473</elem>
+<elem key="type">packetstorm</elem>
+</table>
+<table>
+<elem key="cvss">0.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">PACKETSTORM:144471</elem>
+<elem key="type">packetstorm</elem>
+</table>
+<table>
+<elem key="cvss">0.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">PACKETSTORM:144468</elem>
+<elem key="type">packetstorm</elem>
+</table>
+<table>
+<elem key="cvss">0.0</elem>
+<elem key="is_exploit">true</elem>
+<elem key="id">PACKETSTORM:144462</elem>
+<elem key="type">packetstorm</elem>
+</table>
+</table>
+</script></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="lighttpd" method="probed" conf="10"><cpe>cpe:/a:lighttpd:lighttpd</cpe></service><script id="http-dombased-xss" output="Couldn&apos;t find any DOM based XSS."/><script id="http-server-header" output="server"><elem>server</elem>
+</script><script id="http-stored-xss" output="Couldn&apos;t find any stored XSS vulnerabilities."/><script id="http-csrf" output="Couldn&apos;t find any CSRF vulnerabilities."/></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="lighttpd" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:lighttpd:lighttpd</cpe></service><script id="ssl-dh-params" output="&#xa;  VULNERABLE:&#xa;  Diffie-Hellman Key Exchange Insufficient Group Strength&#xa;    State: VULNERABLE&#xa;      Transport Layer Security (TLS) services that use Diffie-Hellman groups&#xa;      of insufficient strength, especially those using one of a few commonly&#xa;      shared groups, may be susceptible to passive eavesdropping attacks.&#xa;    Check results:&#xa;      WEAK DH GROUP 1&#xa;            Cipher Suite: TLS_DHE_RSA_WITH_AES_128_CBC_SHA&#xa;            Modulus Type: Non-safe prime&#xa;            Modulus Source: RFC5114/1024-bit DSA group with 160-bit prime order subgroup&#xa;            Modulus Length: 1024&#xa;            Generator Length: 1024&#xa;            Public Key Length: 1024&#xa;    References:&#xa;      https://weakdh.org&#xa;"><table key="NMAP-16">
+<elem key="title">Diffie-Hellman Key Exchange Insufficient Group Strength</elem>
+<elem key="state">VULNERABLE</elem>
+<table key="description">
+<elem>Transport Layer Security (TLS) services that use Diffie-Hellman groups&#xa;of insufficient strength, especially those using one of a few commonly&#xa;shared groups, may be susceptible to passive eavesdropping attacks.</elem>
+</table>
+<table key="check_results">
+<elem>WEAK DH GROUP 1&#xa;      Cipher Suite: TLS_DHE_RSA_WITH_AES_128_CBC_SHA&#xa;      Modulus Type: Non-safe prime&#xa;      Modulus Source: RFC5114/1024-bit DSA group with 160-bit prime order subgroup&#xa;      Modulus Length: 1024&#xa;      Generator Length: 1024&#xa;      Public Key Length: 1024</elem>
+</table>
+<table key="refs">
+<elem>https://weakdh.org</elem>
+</table>
+</table>
+</script><script id="http-server-header" output="server"><elem>server</elem>
+</script><script id="http-aspnet-debug" output="ERROR: Script execution failed (use -d to debug)"/><script id="http-dombased-xss" output="Couldn&apos;t find any DOM based XSS."/><script id="http-csrf" output="Couldn&apos;t find any CSRF vulnerabilities."/><script id="http-stored-xss" output="Couldn&apos;t find any stored XSS vulnerabilities."/><script id="http-sql-injection" output="ERROR: Script execution failed (use -d to debug)"/></port>
+</ports>
+<times srtt="16090" rttvar="13417" to="100000"/>
+</host>
+<runstats><finished time="1796140686" timestr="Tue Dec  1 22:58:06 2026" summary="Nmap done at Tue Dec  1 22:58:06 2026; 1 IP address (1 host up) scanned in 144.37 seconds" elapsed="144.37" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

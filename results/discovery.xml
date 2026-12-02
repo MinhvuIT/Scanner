@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Tue Dec  1 22:43:46 2026 as: nmap -sn -oX results/discovery.xml 192.168.1.0/24 -->
+<nmaprun scanner="nmap" args="nmap -sn -oX results/discovery.xml 192.168.1.0/24" start="1796139826" startstr="Tue Dec  1 22:43:46 2026" version="7.99" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.1" addrtype="ipv4"/>
+<address addr="CC:71:90:4E:B2:B0" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+<times srtt="24750" rttvar="19250" to="101750"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.101" addrtype="ipv4"/>
+<address addr="56:96:CB:EC:A4:18" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="108000" rttvar="108000" to="540000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.105" addrtype="ipv4"/>
+<address addr="CC:71:90:86:AF:CE" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+<times srtt="26000" rttvar="26000" to="130000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.107" addrtype="ipv4"/>
+<address addr="04:EC:D8:80:FC:91" addrtype="mac" vendor="Intel Corporate"/>
+<hostnames>
+</hostnames>
+<times srtt="33000" rttvar="33000" to="165000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.111" addrtype="ipv4"/>
+<address addr="1E:5E:EC:89:4C:9B" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="123000" rttvar="123000" to="615000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.113" addrtype="ipv4"/>
+<address addr="A2:80:56:90:4B:4A" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="107000" rttvar="107000" to="535000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.116" addrtype="ipv4"/>
+<address addr="64:32:A8:B4:A1:31" addrtype="mac" vendor="Intel Corporate"/>
+<hostnames>
+</hostnames>
+<times srtt="43125" rttvar="34750" to="182125"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.117" addrtype="ipv4"/>
+<address addr="70:1A:B8:51:5F:A9" addrtype="mac" vendor="Intel Corporate"/>
+<hostnames>
+</hostnames>
+<times srtt="154000" rttvar="154000" to="770000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.118" addrtype="ipv4"/>
+<address addr="B2:38:2F:B9:E2:91" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="148000" rttvar="148000" to="740000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.120" addrtype="ipv4"/>
+<address addr="BE:EF:22:14:38:8C" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="146000" rttvar="146000" to="730000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.121" addrtype="ipv4"/>
+<address addr="02:81:DF:25:86:35" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="70000" rttvar="70000" to="350000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.122" addrtype="ipv4"/>
+<address addr="DC:56:7B:20:CF:E5" addrtype="mac" vendor="Cloud Network Technology Singapore PTE."/>
+<hostnames>
+</hostnames>
+<times srtt="139000" rttvar="139000" to="695000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.124" addrtype="ipv4"/>
+<address addr="DC:56:7B:6D:A7:83" addrtype="mac" vendor="Cloud Network Technology Singapore PTE."/>
+<hostnames>
+</hostnames>
+<times srtt="134000" rttvar="134000" to="670000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.125" addrtype="ipv4"/>
+<address addr="A6:F8:8E:4C:6B:16" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="60312" rttvar="44125" to="236812"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.126" addrtype="ipv4"/>
+<address addr="CC:71:90:F2:9E:0A" addrtype="mac" vendor="Vietnam Post AND Telecommunication Industry Technology Joint Stock Company"/>
+<hostnames>
+</hostnames>
+<times srtt="131000" rttvar="131000" to="655000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.127" addrtype="ipv4"/>
+<address addr="D0:39:57:78:87:13" addrtype="mac" vendor="Liteon Technology"/>
+<hostnames>
+</hostnames>
+<times srtt="132000" rttvar="132000" to="660000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.128" addrtype="ipv4"/>
+<address addr="94:BB:43:18:C4:82" addrtype="mac" vendor="AzureWave Technology"/>
+<hostnames>
+</hostnames>
+<times srtt="138375" rttvar="111000" to="582375"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="192.168.1.119" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1796139834" timestr="Tue Dec  1 22:43:54 2026" summary="Nmap done at Tue Dec  1 22:43:54 2026; 256 IP addresses (18 hosts up) scanned in 7.29 seconds" elapsed="7.29" exit="success"/><hosts up="18" down="238" total="256"/>
+</runstats>
+</nmaprun>
